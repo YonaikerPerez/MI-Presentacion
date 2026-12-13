@@ -1,0 +1,30 @@
+
+body {
+    background-color: lightblue;
+    font-family: Arial;
+    text-align: center;
+}
+
+.tarjeta {
+    background-color: white;
+    width: 300px;
+    margin: 100px auto;
+    padding: 25px;
+    border-radius: 15px;
+}
+
+h1 {
+    color: blue;
+}
+
+button {
+    background-color: green;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: darkgreen;
+}
